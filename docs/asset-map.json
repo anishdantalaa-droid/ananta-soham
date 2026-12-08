@@ -1,0 +1,827 @@
+{
+ "swatches": {
+  "5": [
+   "#8f0920",
+   "#c74f1d",
+   "#ffffff"
+  ],
+  "6": [
+   "#cdaa66",
+   "#5b781b",
+   "#cb587d"
+  ],
+  "7": [
+   "#cb587d",
+   "#72834e",
+   "#ffffff"
+  ],
+  "8": [
+   "#8f0920",
+   "#d0aa65",
+   "#ffffff"
+  ],
+  "9": [
+   "#030403",
+   "#d4d8ce",
+   "#72834e"
+  ],
+  "10": [
+   "#d8bb83",
+   "#95783c",
+   "#7d7235"
+  ],
+  "11": [
+   "#ffffff",
+   "#764043",
+   "#928a47"
+  ],
+  "12": [
+   "#8ea16a",
+   "#cb587d",
+   "#6d2b46"
+  ],
+  "13": [
+   "#9e95cb",
+   "#d97f93",
+   "#a1d2e5"
+  ],
+  "14": [],
+  "15": [
+   "#9e95cb",
+   "#c68196",
+   "#ffffff"
+  ]
+ },
+ "assets": {
+  "p05-1": {
+   "page": 5,
+   "pdfObject": 324,
+   "nativeSize": [
+    1093,
+    820
+   ],
+   "exportSize": [
+    1093,
+    971
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p05-2": {
+   "page": 5,
+   "pdfObject": 696,
+   "nativeSize": [
+    820,
+    1093
+   ],
+   "exportSize": [
+    1093,
+    828
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p05-3": {
+   "page": 5,
+   "pdfObject": 699,
+   "nativeSize": [
+    615,
+    820
+   ],
+   "exportSize": [
+    763,
+    820
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p05-4": {
+   "page": 5,
+   "pdfObject": 693,
+   "nativeSize": [
+    1024,
+    1366
+   ],
+   "exportSize": [
+    1366,
+    874
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p05-5": {
+   "page": 5,
+   "pdfObject": 690,
+   "nativeSize": [
+    1024,
+    1366
+   ],
+   "exportSize": [
+    1366,
+    870
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p06-1": {
+   "page": 6,
+   "pdfObject": 337,
+   "nativeSize": [
+    888,
+    1330
+   ],
+   "exportSize": [
+    1289,
+    1246
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p06-2": {
+   "page": 6,
+   "pdfObject": 722,
+   "nativeSize": [
+    1210,
+    908
+   ],
+   "exportSize": [
+    1210,
+    917
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p06-3": {
+   "page": 6,
+   "pdfObject": 725,
+   "nativeSize": [
+    605,
+    807
+   ],
+   "exportSize": [
+    750,
+    807
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p06-4": {
+   "page": 6,
+   "pdfObject": 719,
+   "nativeSize": [
+    1410,
+    940
+   ],
+   "exportSize": [
+    1410,
+    819
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p06-5": {
+   "page": 6,
+   "pdfObject": 716,
+   "nativeSize": [
+    905,
+    1357
+   ],
+   "exportSize": [
+    1357,
+    1167
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p07-1": {
+   "page": 7,
+   "pdfObject": 351,
+   "nativeSize": [
+    908,
+    1210
+   ],
+   "exportSize": [
+    1210,
+    1167
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p07-2": {
+   "page": 7,
+   "pdfObject": 751,
+   "nativeSize": [
+    645,
+    1398
+   ],
+   "exportSize": [
+    1398,
+    1136
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p07-3": {
+   "page": 7,
+   "pdfObject": 754,
+   "nativeSize": [
+    605,
+    807
+   ],
+   "exportSize": [
+    707,
+    807
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p07-4": {
+   "page": 7,
+   "pdfObject": 748,
+   "nativeSize": [
+    903,
+    1958
+   ],
+   "exportSize": [
+    1958,
+    1253
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p07-5": {
+   "page": 7,
+   "pdfObject": 745,
+   "nativeSize": [
+    1369,
+    941
+   ],
+   "exportSize": [
+    1369,
+    872
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p08-1": {
+   "page": 8,
+   "pdfObject": 365,
+   "nativeSize": [
+    1024,
+    683
+   ],
+   "exportSize": [
+    1024,
+    953
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p08-2": {
+   "page": 8,
+   "pdfObject": 780,
+   "nativeSize": [
+    1536,
+    1025
+   ],
+   "exportSize": [
+    1536,
+    1137
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p08-3": {
+   "page": 8,
+   "pdfObject": 783,
+   "nativeSize": [
+    683,
+    1024
+   ],
+   "exportSize": [
+    898,
+    1024
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p08-4": {
+   "page": 8,
+   "pdfObject": 777,
+   "nativeSize": [
+    1536,
+    1025
+   ],
+   "exportSize": [
+    1536,
+    981
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p08-5": {
+   "page": 8,
+   "pdfObject": 774,
+   "nativeSize": [
+    1536,
+    1025
+   ],
+   "exportSize": [
+    1536,
+    924
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p09-1": {
+   "page": 9,
+   "pdfObject": 816,
+   "nativeSize": [
+    615,
+    820
+   ],
+   "exportSize": [
+    820,
+    729
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p09-2": {
+   "page": 9,
+   "pdfObject": 810,
+   "nativeSize": [
+    774,
+    1678
+   ],
+   "exportSize": [
+    1621,
+    1228
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p09-3": {
+   "page": 9,
+   "pdfObject": 813,
+   "nativeSize": [
+    387,
+    839
+   ],
+   "exportSize": [
+    780,
+    839
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p09-4": {
+   "page": 9,
+   "pdfObject": 807,
+   "nativeSize": [
+    960,
+    1280
+   ],
+   "exportSize": [
+    1280,
+    880
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p09-5": {
+   "page": 9,
+   "pdfObject": 804,
+   "nativeSize": [
+    1800,
+    1200
+   ],
+   "exportSize": [
+    1800,
+    1233
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p10-1": {
+   "page": 10,
+   "pdfObject": 847,
+   "nativeSize": [
+    1639,
+    1229
+   ],
+   "exportSize": [
+    1364,
+    1213
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p10-2": {
+   "page": 10,
+   "pdfObject": 842,
+   "nativeSize": [
+    1639,
+    1229
+   ],
+   "exportSize": [
+    1621,
+    1228
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p10-3": {
+   "page": 10,
+   "pdfObject": 839,
+   "nativeSize": [
+    2420,
+    1815
+   ],
+   "exportSize": [
+    1128,
+    1213
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p10-4": {
+   "page": 10,
+   "pdfObject": 839,
+   "nativeSize": [
+    2420,
+    1815
+   ],
+   "exportSize": [
+    2099,
+    1443
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p10-5": {
+   "page": 10,
+   "pdfObject": 836,
+   "nativeSize": [
+    1366,
+    1024
+   ],
+   "exportSize": [
+    1366,
+    936
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p11-1": {
+   "page": 11,
+   "pdfObject": 877,
+   "nativeSize": [
+    516,
+    1119
+   ],
+   "exportSize": [
+    1119,
+    995
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p11-2": {
+   "page": 11,
+   "pdfObject": 871,
+   "nativeSize": [
+    645,
+    1398
+   ],
+   "exportSize": [
+    1398,
+    1059
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p11-3": {
+   "page": 11,
+   "pdfObject": 874,
+   "nativeSize": [
+    387,
+    839
+   ],
+   "exportSize": [
+    780,
+    839
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p11-4": {
+   "page": 11,
+   "pdfObject": 866,
+   "nativeSize": [
+    2688,
+    1512
+   ],
+   "exportSize": [
+    2100,
+    1344
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p11-5": {
+   "page": 11,
+   "pdfObject": 866,
+   "nativeSize": [
+    2688,
+    1512
+   ],
+   "exportSize": [
+    2111,
+    1344
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p12-1": {
+   "page": 12,
+   "pdfObject": 908,
+   "nativeSize": [
+    998,
+    1497
+   ],
+   "exportSize": [
+    1364,
+    1213
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p12-2": {
+   "page": 12,
+   "pdfObject": 902,
+   "nativeSize": [
+    645,
+    1398
+   ],
+   "exportSize": [
+    1398,
+    1059
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p12-3": {
+   "page": 12,
+   "pdfObject": 905,
+   "nativeSize": [
+    387,
+    839
+   ],
+   "exportSize": [
+    780,
+    839
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p12-4": {
+   "page": 12,
+   "pdfObject": 899,
+   "nativeSize": [
+    903,
+    1958
+   ],
+   "exportSize": [
+    1958,
+    1339
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p12-5": {
+   "page": 12,
+   "pdfObject": 896,
+   "nativeSize": [
+    1028,
+    1285
+   ],
+   "exportSize": [
+    1285,
+    880
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p13-1": {
+   "page": 13,
+   "pdfObject": 933,
+   "nativeSize": [
+    423,
+    584
+   ],
+   "exportSize": [
+    584,
+    519
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p13-2": {
+   "page": 13,
+   "pdfObject": 927,
+   "nativeSize": [
+    1640,
+    1229
+   ],
+   "exportSize": [
+    1621,
+    1228
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p13-3": {
+   "page": 13,
+   "pdfObject": 930,
+   "nativeSize": [
+    424,
+    596
+   ],
+   "exportSize": [
+    554,
+    596
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p13-4": {
+   "page": 13,
+   "pdfObject": 924,
+   "nativeSize": [
+    1286,
+    1714
+   ],
+   "exportSize": [
+    1714,
+    1253
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p13-5": {
+   "page": 13,
+   "pdfObject": 921,
+   "nativeSize": [
+    972,
+    1728
+   ],
+   "exportSize": [
+    1728,
+    1118
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p14-1": {
+   "page": 14,
+   "pdfObject": 964,
+   "nativeSize": [
+    603,
+    1311
+   ],
+   "exportSize": [
+    1311,
+    1166
+   ],
+   "source": "screenshot",
+   "note": "Instagram post from another account (wishtelia_bymanvitha)"
+  },
+  "p14-2": {
+   "page": 14,
+   "pdfObject": 958,
+   "nativeSize": [
+    774,
+    1678
+   ],
+   "exportSize": [
+    1621,
+    1228
+   ],
+   "source": "screenshot",
+   "note": "Instagram post from another account (Rizwan Ahmedia Furniture Hussaini)"
+  },
+  "p14-3": {
+   "page": 14,
+   "pdfObject": 961,
+   "nativeSize": [
+    320,
+    399
+   ],
+   "exportSize": [
+    371,
+    399
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p14-4": {
+   "page": 14,
+   "pdfObject": 955,
+   "nativeSize": [
+    903,
+    1958
+   ],
+   "exportSize": [
+    1979,
+    1447
+   ],
+   "source": "screenshot",
+   "note": ""
+  },
+  "p14-5": {
+   "page": 14,
+   "pdfObject": 952,
+   "nativeSize": [
+    564,
+    423
+   ],
+   "exportSize": [
+    564,
+    365
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p15-1": {
+   "page": 15,
+   "pdfObject": 995,
+   "nativeSize": [
+    935,
+    1402
+   ],
+   "exportSize": [
+    1364,
+    1213
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p15-2": {
+   "page": 15,
+   "pdfObject": 989,
+   "nativeSize": [
+    1233,
+    822
+   ],
+   "exportSize": [
+    1233,
+    934
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p15-3": {
+   "page": 15,
+   "pdfObject": 992,
+   "nativeSize": [
+    918,
+    1377
+   ],
+   "exportSize": [
+    1128,
+    1213
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p15-4": {
+   "page": 15,
+   "pdfObject": 986,
+   "nativeSize": [
+    1313,
+    875
+   ],
+   "exportSize": [
+    1313,
+    1092
+   ],
+   "source": "photo",
+   "note": ""
+  },
+  "p15-5": {
+   "page": 15,
+   "pdfObject": 983,
+   "nativeSize": [
+    2025,
+    1350
+   ],
+   "exportSize": [
+    2025,
+    1182
+   ],
+   "source": "photo",
+   "note": ""
+  }
+ }
+}

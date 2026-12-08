@@ -1,0 +1,63 @@
+---
+import { SITE, telHref } from '../data/site';
+const year = new Date().getFullYear();
+---
+
+<footer class="dark">
+  <div class="wrap inner">
+    <p class="line">{SITE.brandLine}</p>
+    <div class="cols">
+      <nav aria-label="Footer">
+        <a href="/portfolio">Portfolio</a>
+        <a href="/studio">Studio & services</a>
+        <a href="/contact">Get in touch</a>
+      </nav>
+      <div class="contact">
+        {SITE.contact.people.map((p) => <a href={telHref(p.phone)}>{p.name} · {p.phone}</a>)}
+        <a href={`mailto:${SITE.contact.email}`}>{SITE.contact.email}</a>
+        <a href={SITE.contact.instagram.url} rel="noopener" target="_blank">Instagram {SITE.contact.instagram.handle}</a>
+      </div>
+    </div>
+    <hr class="rule" />
+    <p class="small">© {year} {SITE.name} · Hyderabad</p>
+  </div>
+</footer>
+
+<style>
+  footer {
+    padding: 4.5rem 0 2rem;
+  }
+  .line {
+    font-family: var(--display);
+    font-style: italic;
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    color: var(--ivory);
+    margin-bottom: 2.5rem;
+  }
+  .cols {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem 5rem;
+    margin-bottom: 3rem;
+  }
+  nav,
+  .contact {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+  a {
+    text-decoration: none;
+    color: var(--ivory-soft);
+    font-size: 0.9375rem;
+    width: fit-content;
+  }
+  a:hover {
+    color: var(--ivory);
+  }
+  .small {
+    margin: 1.4rem 0 0;
+    font-size: 0.8125rem;
+    color: var(--ivory-soft);
+  }
+</style>

@@ -1,0 +1,21 @@
+{
+  "name": "the-ananta-soham",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check.mjs",
+    "build:preview": "PREVIEW=1 astro build --outDir dist-preview && node scripts/relativize.mjs dist-preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/cormorant-garamond": "^5.3.1",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "astro": "^7.4.14"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

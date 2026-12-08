@@ -1,0 +1,326 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../layouts/Layout.astro';
+import Photo from '../components/Photo.astro';
+import Enquiry from '../components/Enquiry.astro';
+import monogram from '../assets/brand/monogram-ivory.png';
+import wordmark from '../assets/brand/wordmark-ivory.png';
+import { SITE, HOME, SERVICES, bySlug } from '../data/site';
+
+const heroG = bySlug(HOME.hero.gallery);
+const hero = heroG.photos[HOME.hero.photo];
+const selected = HOME.selected
+  .map((s) => ({ g: bySlug(s.gallery), pick: s.photo }))
+  .filter(({ g }) => g.published);
+---
+
+<Layout header="dark">
+  <section class="dark hero" aria-labelledby="hero-title">
+    <div class="hero-grid wrap">
+      <div class="hero-copy">
+        <Image src={monogram} alt="" width={190} densities={[1, 2]} class="hero-mono" loading="eager" />
+        <h1 id="hero-title">
+          <span class="sr-only">{SITE.name}</span>
+          <Image src={wordmark} alt="" width={420} densities={[1, 2]} class="hero-word" loading="eager" />
+        </h1>
+        <p class="hero-line">{SITE.brandLine}</p>
+        <p class="hero-sub">A design-led wedding and events studio, born in Hyderabad.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="/portfolio">Explore the portfolio</a>
+          <a class="btn btn-ghost" href="/contact#enquire">Plan your celebration</a>
+        </div>
+      </div>
+      <a class="hero-photo ph" href={`/portfolio/${heroG.slug}`} aria-label={`${heroG.category}: ${heroG.title}`}>
+        <Photo file={hero.file} alt={hero.alt} focus={HOME.hero.focus} eager sizes="(min-width: 980px) 58vw, 100vw" />
+        <span class="hero-tag">{heroG.category} · {heroG.title}</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="light leafy section" aria-labelledby="about-title">
+    <div class="wrap about">
+      <p class="eyebrow">The studio</p>
+      <h2 id="about-title" class="display-l reveal">Every celebration deserves to be felt long after it ends.</h2>
+      <div class="about-body reveal">
+        <p class="lede">
+          Founded by two friends, Anuhya and Sonu Reddy, who fell in love with celebrations long before they ever planned one.
+          Weddings are never just about the décor. They are about devotion.
+        </p>
+        <a class="link" href="/studio">Our story and services</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="light section selected" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-title" class="display-l">From the mandap to the mehendi</h2>
+        </div>
+        <a class="btn btn-ghost" href="/portfolio">All eleven galleries</a>
+      </div>
+      <ul class="work">
+        {
+          selected.map(({ g, pick }, i) => {
+            const p = g.photos[pick ?? g.featured];
+            return (
+              <li class={`w w${i + 1} reveal`}>
+                <a href={`/portfolio/${g.slug}`}>
+                  <div class="ph">
+                    <Photo file={p.file} alt={p.alt} focus={p.focus} sizes="(min-width: 860px) 50vw, 100vw" />
+                  </div>
+                  <p class="cat">{g.category}</p>
+                  <h3>{g.title}</h3>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="light section services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <hr class="rule" />
+      <div class="svc-grid">
+        <div>
+          <p class="eyebrow">What we do</p>
+          <h2 id="svc-title" class="display-m">Design, planning and the guest experience, under one roof.</h2>
+        </div>
+        <ul class="svc">
+          {
+            SERVICES.map((s) => (
+              <li>
+                <h3>{s.title}</h3>
+                <p class="muted">{s.items.join(' · ')}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark section promise" aria-labelledby="promise-title">
+    <div class="wrap narrow">
+      <p class="eyebrow">Our promise</p>
+      <h2 id="promise-title" class="display-l">Rooted in Indian tradition. Guided by design. Warm in every approach.</h2>
+      <p class="lede muted">
+        We believe luxury is not measured by scale or budget. It is measured by how deeply a celebration is felt.
+      </p>
+    </div>
+  </section>
+
+  <Enquiry />
+</Layout>
+
+<style>
+  .hero {
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    padding: 6.5rem 0 3rem;
+  }
+  .hero-grid {
+    display: grid;
+    gap: clamp(2.5rem, 5vw, 5rem);
+    align-items: center;
+  }
+  @media (min-width: 980px) {
+    .hero-grid {
+      grid-template-columns: 0.85fr 1.15fr;
+    }
+  }
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .hero-mono {
+    width: clamp(120px, 15vw, 190px);
+    height: auto;
+    margin-bottom: 1.75rem;
+  }
+  .hero-copy h1 {
+    margin: 0;
+  }
+  .hero-word {
+    width: clamp(260px, 30vw, 420px);
+    height: auto;
+  }
+  .hero-line {
+    font-family: var(--display);
+    font-style: italic;
+    font-size: clamp(1.3rem, 2vw, 1.6rem);
+    color: var(--champagne);
+    margin: 1.4rem 0 0.4rem;
+  }
+  .hero-sub {
+    color: var(--ivory-soft);
+    font-size: 0.975rem;
+    margin-bottom: 2.25rem;
+  }
+  .hero-copy .actions {
+    justify-content: center;
+  }
+  .hero-photo {
+    display: block;
+    aspect-ratio: 3 / 2;
+    position: relative;
+  }
+  .hero-tag {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    padding: 0.6rem 0.9rem;
+    font-size: 0.8125rem;
+    color: var(--ivory);
+    background: linear-gradient(transparent, rgba(20, 3, 5, 0.7));
+    width: 100%;
+  }
+  @media (max-width: 979px) {
+    .hero {
+      min-height: auto;
+    }
+    .hero-photo {
+      aspect-ratio: 4 / 3;
+      margin: 0 calc(var(--gutter) * -1);
+    }
+  }
+
+  .about {
+    display: grid;
+    gap: 2rem 5rem;
+  }
+  @media (min-width: 900px) {
+    .about {
+      grid-template-columns: 1.1fr 1fr;
+      align-items: end;
+    }
+    .about .eyebrow {
+      grid-column: 1 / -1;
+      margin-bottom: 0;
+    }
+  }
+  .about-body .lede {
+    margin-bottom: 1.5rem;
+  }
+
+  .selected {
+    padding-top: 0;
+  }
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: clamp(2rem, 4vw, 3.5rem);
+  }
+  .work {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: clamp(2rem, 3vw, 3rem) var(--gap);
+    grid-template-columns: repeat(12, 1fr);
+  }
+  .w {
+    grid-column: span 12;
+  }
+  .w a {
+    text-decoration: none;
+    display: block;
+  }
+  .w .ph {
+    aspect-ratio: 4 / 3;
+  }
+  .w .ph :global(img) {
+    transition: transform 1.2s ease;
+  }
+  .w a:hover .ph :global(img) {
+    transform: scale(1.03);
+  }
+  .cat {
+    margin: 0.9rem 0 0.1rem;
+    font-size: 0.8125rem;
+    letter-spacing: 0.06em;
+    color: var(--espresso-soft);
+  }
+  .w h3 {
+    font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+  }
+  @media (min-width: 860px) {
+    .w1 {
+      grid-column: 1 / span 7;
+    }
+    .w2 {
+      grid-column: 8 / span 5;
+      margin-top: 18%;
+    }
+    .w2 .ph,
+    .w5 .ph {
+      aspect-ratio: 4 / 5;
+    }
+    .w3 {
+      grid-column: 1 / span 5;
+    }
+    .w3 .ph {
+      aspect-ratio: 4 / 5;
+    }
+    .w4 {
+      grid-column: 6 / span 7;
+      margin-top: 22%;
+    }
+    .w5 {
+      grid-column: 2 / span 5;
+    }
+    .w6 {
+      grid-column: 7 / span 6;
+      margin-top: 12%;
+    }
+  }
+
+  .services {
+    padding-top: 0;
+  }
+  .svc-grid {
+    display: grid;
+    gap: 2.5rem 5rem;
+    padding-top: clamp(3rem, 6vw, 5rem);
+  }
+  @media (min-width: 900px) {
+    .svc-grid {
+      grid-template-columns: 1fr 1.2fr;
+    }
+  }
+  .svc {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .svc li {
+    padding: 1.4rem 0;
+    border-bottom: 1px solid var(--rule-light);
+  }
+  .svc li:first-child {
+    padding-top: 0;
+  }
+  .svc h3 {
+    font-size: 1.75rem;
+    margin-bottom: 0.4rem;
+  }
+  .svc p {
+    margin: 0;
+  }
+
+  .promise h2 {
+    margin-bottom: 1.5rem;
+  }
+  .promise {
+    border-bottom: 1px solid var(--rule-dark);
+  }
+</style>

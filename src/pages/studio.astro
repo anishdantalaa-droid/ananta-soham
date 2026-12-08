@@ -1,0 +1,224 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Photo from '../components/Photo.astro';
+import Enquiry from '../components/Enquiry.astro';
+import { SERVICES, CELEBRATIONS, bySlug } from '../data/site';
+
+const a = bySlug('engagement-ivory-greenery').photos[2];
+const b = bySlug('wedding-daylight-garlands').photos[0];
+const c = bySlug('pellikuthuru-green-berry').photos[1];
+---
+
+<Layout
+  title="Studio & services"
+  description="The Ananta Soham was founded in Hyderabad by two friends, Anuhya and Sonu Reddy. Décor and styling, concept design, planning and coordination, venue and vendor coordination, catering, photography and return favours."
+>
+  <section class="light leafy story">
+    <div class="wrap grid">
+      <div class="copy">
+        <p class="eyebrow">Who we are</p>
+        <h1 class="display-xl">Two friends, and a love of celebrations.</h1>
+        <p class="lede">
+          The Ananta Soham is a design-led wedding and events studio born in Hyderabad, built on one unwavering belief: that every
+          celebration deserves to be felt long after it ends.
+        </p>
+        <p>
+          Founded by Anuhya and Sonu Reddy, two friends who fell in love with celebrations long before they ever planned one, the studio
+          was born from years spent in the events industry: watching families come together, witnessing rituals unfold, and
+          understanding deeply that weddings are never just about the décor. They are about devotion.
+        </p>
+        <p>
+          We plan, design, style and manage weddings and celebrations of every scale, from the most intimate gatherings to the grandest
+          of affairs. Every occasion we touch is approached with the same warmth, the same intention and the same obsession with getting
+          every detail right.
+        </p>
+      </div>
+      <div class="pics">
+        <div class="ph p1"><Photo file={a.file} alt={a.alt} sizes="(min-width: 980px) 24vw, 50vw" eager /></div>
+        <div class="ph p2"><Photo file={b.file} alt={b.alt} sizes="(min-width: 980px) 20vw, 50vw" /></div>
+        <div class="ph p3"><Photo file={c.file} alt={c.alt} sizes="(min-width: 980px) 20vw, 50vw" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light section services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <hr class="rule" />
+      <div class="svc-head">
+        <p class="eyebrow">Curated services</p>
+        <h2 id="svc-title" class="display-l">Cohesive, personal, and effortlessly put together.</h2>
+      </div>
+      <div class="cols">
+        {
+          SERVICES.map((s, i) => (
+            <article class="col reveal">
+              <p class="num">0{i + 1}</p>
+              <h3>{s.title}</h3>
+              <p class="muted">{s.intro}</p>
+              <ul>
+                {s.items.map((it) => (
+                  <li>{it}</li>
+                ))}
+              </ul>
+            </article>
+          ))
+        }
+      </div>
+      <div class="celebrations">
+        <h3>Celebrations we design</h3>
+        <p class="muted small">
+          From weddings and pre-wedding functions to birthdays, baby showers and intimate gatherings, each event is thoughtfully designed
+          to reflect a distinct vision.
+        </p>
+        <ul>{CELEBRATIONS.map((c) => <li>{c}</li>)}</ul>
+        <a class="link" href="/portfolio">See the portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark section promise" aria-labelledby="promise-title">
+    <div class="wrap narrow">
+      <p class="eyebrow">Our promise</p>
+      <h2 id="promise-title" class="display-l">Rooted in Indian tradition. Guided by design. Warm in every approach.</h2>
+      <div class="pbody">
+        <p>
+          Whether your celebration is intimate or grand, modern or timeless, our promise remains the same: to bring thoughtfulness,
+          intention and unwavering care to every moment we create.
+        </p>
+        <p>We believe luxury is not measured by scale or budget. It is measured by how deeply a celebration is felt.</p>
+        <p>
+          At The Ananta Soham, every family receives the same dedication, the same design integrity and the same warmth. Because every
+          story deserves to be told beautifully. Every celebration is approached as if it were the only one that matters.
+        </p>
+        <p class="sign">This is our promise.</p>
+      </div>
+    </div>
+  </section>
+
+  <Enquiry />
+</Layout>
+
+<style>
+  .story {
+    padding: clamp(8rem, 15vw, 11rem) 0 clamp(4rem, 8vw, 7rem);
+  }
+  .grid {
+    display: grid;
+    gap: 3.5rem clamp(3rem, 6vw, 6rem);
+    align-items: center;
+  }
+  @media (min-width: 980px) {
+    .grid {
+      grid-template-columns: 1.05fr 1fr;
+    }
+  }
+  h1 {
+    max-width: 12ch;
+    margin-bottom: 1.75rem;
+  }
+  .copy .lede {
+    margin-bottom: 1.5rem;
+  }
+  .copy p:not(.lede) {
+    max-width: 36rem;
+  }
+  .pics {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    grid-template-rows: auto auto;
+    gap: var(--gap);
+  }
+  .p1 {
+    grid-row: 1 / span 2;
+    aspect-ratio: 3 / 4.6;
+  }
+  .p2,
+  .p3 {
+    aspect-ratio: 4 / 5;
+  }
+
+  .services {
+    padding-top: 0;
+  }
+  .svc-head {
+    padding-top: clamp(3rem, 6vw, 5rem);
+    max-width: 44rem;
+    margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  }
+  .cols {
+    display: grid;
+    gap: 2.5rem clamp(2rem, 4vw, 4rem);
+  }
+  @media (min-width: 860px) {
+    .cols {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .col {
+    border-top: 1px solid var(--burgundy);
+    padding-top: 1.4rem;
+  }
+  .num {
+    font-family: var(--display);
+    color: var(--espresso-soft);
+    margin: 0 0 0.6rem;
+  }
+  .col h3 {
+    font-size: 2rem;
+    margin-bottom: 0.6rem;
+  }
+  .col ul,
+  .celebrations ul {
+    list-style: none;
+    padding: 0;
+    margin: 1.25rem 0 0;
+  }
+  .col li {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--rule-light);
+  }
+  .celebrations {
+    margin-top: clamp(3.5rem, 7vw, 6rem);
+    background: var(--paper-2);
+    padding: clamp(1.75rem, 4vw, 3rem);
+  }
+  .celebrations h3 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  .small {
+    font-size: 0.95rem;
+    max-width: 40rem;
+  }
+  .celebrations ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+  }
+  .celebrations li {
+    font-family: var(--display);
+    font-size: 1.3rem;
+    color: var(--burgundy);
+    padding: 0.35rem 0.9rem;
+    border: 1px solid var(--rule-light);
+    background: var(--paper);
+  }
+  .promise h2 {
+    margin-bottom: 2rem;
+  }
+  .pbody {
+    font-size: 1.08rem;
+    color: var(--ivory);
+  }
+  .sign {
+    font-family: var(--display);
+    font-style: italic;
+    font-size: 1.6rem;
+    color: var(--champagne);
+    margin-top: 1.5rem;
+  }
+  .promise {
+    border-bottom: 1px solid var(--rule-dark);
+  }
+</style>

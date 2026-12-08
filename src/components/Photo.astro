@@ -1,0 +1,33 @@
+---
+import { Picture } from 'astro:assets';
+import { photo } from '../data/images';
+
+interface Props {
+  file: string;
+  alt: string;
+  sizes: string;
+  focus?: string;
+  eager?: boolean;
+  class?: string;
+}
+const { file, alt, sizes, focus, eager = false, class: cls } = Astro.props;
+const src = photo(file);
+// PREVIEW=1 makes a light build for hosted previews (WebP only, two sizes).
+const preview = process.env.PREVIEW === '1';
+const widths = (preview ? [700, 1400] : [400, 640, 960, 1280, 1700, 2200]).filter((w) => w < src.width);
+widths.push(preview ? Math.min(src.width, 1400) : src.width);
+---
+
+<Picture
+  src={src}
+  alt={alt}
+  formats={preview ? ['webp'] : ['avif', 'webp']}
+  fallbackFormat={preview ? 'webp' : 'jpg'}
+  widths={widths}
+  sizes={sizes}
+  loading={eager ? 'eager' : 'lazy'}
+  fetchpriority={eager ? 'high' : 'auto'}
+  decoding="async"
+  class={cls}
+  style={focus ? `object-position:${focus}` : undefined}
+/>
