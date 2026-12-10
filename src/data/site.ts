@@ -22,7 +22,7 @@ export const SITE = {
    * e.g. 'https://theanantasoham.com'. Leave empty until it is registered:
    * canonical URLs and absolute social-sharing links switch on when it is set.
    */
-  domain: '',
+  domain: 'https://www.theanantasoham.com',
 
   contact: {
     email: 'theanantasoham@gmail.com',
